@@ -1,0 +1,51 @@
+name: cafe_cintanya_disini
+description: Aplikasi Cafe Cintanya Disini - Frontend Flutter
+publish_to: "none"
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.6
+  provider: ^6.1.2
+  shared_preferences: ^2.3.0
+
+  # QR Scanner (mobile only)
+  mobile_scanner: ^3.5.0
+
+  # QR Generator for Web Simulation
+  qr_flutter: ^4.1.0
+  
+  # Fonts
+  google_fonts: ^6.2.1
+
+  # Localization
+  intl: ^0.20.2
+  flutter_localizations:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - assets/images/
+
+# ⚠️ HARUS DI LUAR flutter:
+flutter_gen:
+  output: lib/generated/
+
+gen_l10n:
+  arb-dir: lib/l10n
+  template-arb-file: app_en.arb
+  output-dir: lib/l10n/generated
+  output-class: AppLocalizations
+  nullable-getter: false
+  synthetic-package: true

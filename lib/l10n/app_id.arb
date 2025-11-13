@@ -1,0 +1,14 @@
+{
+  "@@locale": "id",
+  "appTitle": "Cafe Cintanya Disini",
+  "email": "Email",
+  "password": "Kata Sandi",
+  "login": "Masuk",
+  "dontHaveAccount": "Belum punya akun?",
+  "home": "Beranda",
+  "settings": "Pengaturan",
+  "theme": "Tema",
+  "darkMode": "Mode Gelap",
+  "lightMode": "Mode Terang",
+  "language": "Bahasa"
+}
